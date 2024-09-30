@@ -137,8 +137,6 @@ The emulator supports the following registers. Each register is associated with 
 
 - **af**: Floating-point register `a`
 - **bf**: Floating-point register `b`
-- **cf**: Floating-point register `c`
-- **df**: Floating-point register `d`
 
 ---
 
